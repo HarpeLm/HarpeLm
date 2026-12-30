@@ -11,7 +11,7 @@
 <h3 align="center">Open source</h3>
 
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AHarpeLm+-user%3AHarpeLm+is%3Amerged"><img alt="Merged PRs" src="https://img.shields.io/github/issues-search?query=author%3AHarpeLm%20-user%3AHarpeLm%20is%3Apr%20is%3Amerged&label=Merged%20PRs&color=8957e5&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AHarpeLm+-user%3AHarpeLm+-user%3Amemsafe-codecs+is%3Amerged"><img alt="Merged PRs" src="https://img.shields.io/github/issues-search?query=author%3AHarpeLm%20-user%3AHarpeLm%20-user%3Amemsafe-codecs%20is%3Apr%20is%3Amerged&label=Merged%20PRs&color=8957e5&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://github.com/tracel-ai/burn-onnx/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="burn-onnx" src="https://img.shields.io/github/issues-search?query=repo%3Atracel-ai/burn-onnx%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=burn-onnx&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://github.com/tracel-ai/burn/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="burn" src="https://img.shields.io/github/issues-search?query=repo%3Atracel-ai/burn%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=burn&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://github.com/nyakang/nyaterm/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="nyaterm" src="https://img.shields.io/github/issues-search?query=repo%3Anyakang/nyaterm%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=nyaterm&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
@@ -24,7 +24,7 @@
   <a href="https://github.com/rustsec/advisory-db/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="RustSec advisory-db" src="https://img.shields.io/github/issues-search?query=repo%3Arustsec/advisory-db%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=RustSec&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://github.com/smallvec/smallvec/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="smallvec" src="https://img.shields.io/github/issues-search?query=repo%3Asmallvec/smallvec%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=smallvec&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://github.com/uutils/awk/pulls?q=is%3Apr+author%3AHarpeLm+is%3Amerged"><img alt="uutils awk" src="https://img.shields.io/github/issues-search?query=repo%3Auutils/awk%20author%3AHarpeLm%20is%3Apr%20is%3Amerged&label=uutils%20awk&color=F74C00&style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117"/></a>
-  <a href="https://github.com/issues?q=is%3Aissue+author%3AHarpeLm+-user%3AHarpeLm"><img alt="Issues opened" src="https://img.shields.io/github/issues-search?query=author%3AHarpeLm%20-user%3AHarpeLm%20is%3Aissue&label=Issues%20opened&color=238636&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://github.com/issues?q=is%3Aissue+author%3AHarpeLm+-user%3AHarpeLm+-user%3Amemsafe-codecs"><img alt="Issues opened" src="https://img.shields.io/github/issues-search?query=author%3AHarpeLm%20-user%3AHarpeLm%20-user%3Amemsafe-codecs%20is%3Aissue&label=Issues%20opened&color=238636&style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
 <h3 align="center">Stack</h3>
